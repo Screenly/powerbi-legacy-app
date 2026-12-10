@@ -73,7 +73,8 @@ settings:
       You can the value of this in the URL when you are viewing the page, and this starts with `ReportSection50033...a22c`.
   sentry_dsn:
     type: secret
-    title: Sentry Client Key
+    title: Sentry DSN
     optional: true
     is_global: true
-    help_text: Sentry Client Key from Sentry SDK for error capturing.
+    help_text: |
+      Enter your Sentry DSN to enable error tracking and monitoring.
