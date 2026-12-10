@@ -71,3 +71,10 @@ settings:
     help_text: |
       Display a specific page (i.e. tab name) within a given Power BI report to display. Note that this is NOT the name shown in the report.
       You can the value of this in the URL when you are viewing the page, and this starts with `ReportSection50033...a22c`.
+  sentry_dsn:
+    type: secret
+    title: Sentry DSN
+    optional: true
+    is_global: true
+    help_text: |
+      Enter your Sentry DSN to enable error tracking and monitoring.
